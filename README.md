@@ -99,6 +99,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [Security Headers](https://securityheaders.com/) - Check HTTP security headers for a website.
 - [DNS Checker](https://dnschecker.org/) - Global DNS propagation and lookup utility.
 - [Webhook.site](https://webhook.site/) - Inspect incoming webhooks, HTTP requests, and callbacks.
+- [DoneInTab CSV Viewer & Cleaner](https://doneintab.com/data-tools/csv-viewer) - View, search and clean CSV files locally in the browser with support for multiple delimiters. `local-first`
 
 ## Tool Directories and Discovery
 
