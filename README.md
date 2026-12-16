@@ -71,6 +71,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [Mermaid Live Editor](https://mermaid.live/) - Create and preview Mermaid diagrams directly in the browser. `open-source`
 - [Crontab Guru](https://crontab.guru/) - Human-readable editor and explainer for cron schedules.
 - [JSON Editor Online](https://jsoneditoronline.org/) - View, format, compare, and edit JSON documents in the browser.
+- [M3U to Xtream Codes Converter](https://zyminex.com/iptv-usa/m3u-to-xtream-codes-converter/) - Parse M3U playlist URLs into server, credential, and XMLTV EPG fields locally. `local-first` `privacy-first`
 
 ## Design and Creative Tools
 
