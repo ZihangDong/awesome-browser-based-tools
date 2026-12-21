@@ -59,7 +59,9 @@ This repository is maintained as a practical discovery list, not a paid director
 - [Kapwing](https://www.kapwing.com/tools) - Collection of browser-based media editing tools for creators.
 - [EzGIF](https://ezgif.com/) - Long-running web toolkit for GIF editing, conversion, resizing, cropping, and optimization.
 
-- [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally. local-first privacy-first\n\n## Developer Utilities
+- [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally. local-first privacy-first
+
+## Developer Utilities
 
 - [CyberChef](https://gchq.github.io/CyberChef/) - The cyber Swiss Army knife for encoding, decoding, encryption, compression, and data transforms. `local-first` `open-source`
 - [StackBlitz](https://stackblitz.com/) - Browser-based development environment for web apps.
