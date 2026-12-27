@@ -102,6 +102,7 @@ This repository is maintained as a practical discovery list, not a paid director
 
 ## Tool Directories and Discovery
 
+- [WebToolsPlanet](https://webtoolsplanet.com/) - Browser-based utilities for images, PDFs, code, and text, with Smart Paste to identify formats and suggest relevant tools. `directory`
 - [ToolKnit](https://toolknit.com) - Curated directory for practical online tools across categories. `directory`
 - [AlternativeTo](https://alternativeto.net/) - Community-driven software and web app alternatives directory. `directory`
 - [Product Hunt](https://www.producthunt.com/) - Launch and discovery platform for new software products. `directory`
