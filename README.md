@@ -107,6 +107,7 @@ This repository is maintained as a practical discovery list, not a paid director
 - [Product Hunt](https://www.producthunt.com/) - Launch and discovery platform for new software products. `directory`
 - [There is an AI for That](https://theresanaiforthat.com/) - Large discovery directory for AI tools. `directory`
 - [Tiny Startups](https://tiny-startups.com/) - Discovery list for small products, indie tools, and micro-SaaS projects. `directory`
+- [FreeWebApp](https://freewebapp.pages.dev/) - Free browser tools that run locally with no signup: PDF, image, video, office and developer utilities. `directory`
 
 ---
 
